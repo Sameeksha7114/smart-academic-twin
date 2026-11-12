@@ -1,0 +1,185 @@
+.twin-prediction {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  color: #182033;
+}
+
+.twin-prediction-heading {
+  margin-bottom: 25px;
+}
+
+.twin-prediction-heading h2 {
+  margin-bottom: 8px;
+}
+
+.twin-prediction-heading p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.twin-prediction-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.twin-prediction-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.twin-prediction-field label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.twin-prediction-field input,
+.twin-prediction-field select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #182033;
+  font-size: 14px;
+}
+
+.twin-prediction-note {
+  color: #64748b;
+  font-size: 12px;
+  margin: 18px 0;
+}
+
+.twin-predict-button {
+  background: #315bea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 22px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.twin-predict-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.twin-prediction-result {
+  margin-top: 25px;
+  padding: 22px;
+  background: #f0f5ff;
+  border-radius: 12px;
+}
+
+.twin-prediction-result h2 {
+  color: #315bea;
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.twin-prediction-result h2 span {
+  font-size: 18px;
+  color: #64748b;
+}
+
+.twin-prediction-result p {
+  color: #475569;
+}
+
+.twin-prediction-error {
+  margin-top: 20px;
+  padding: 12px;
+  background: #fff1f1;
+  color: #b42318;
+  border-radius: 8px;
+}
+
+@media (max-width: 650px) {
+  .twin-prediction-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* PREDICTION HISTORY */
+
+.twin-prediction-history {
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid #e5e8ef;
+}
+
+.twin-history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.twin-history-heading h2 {
+  margin: 0 0 6px;
+  color: #182033;
+}
+
+.twin-history-heading p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+}
+
+.twin-history-refresh {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #263b80;
+  color: white;
+  cursor: pointer;
+}
+
+.twin-history-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.twin-history-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.twin-history-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.twin-history-table th,
+.twin-history-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e8ef;
+  font-size: 14px;
+}
+
+.twin-history-table th {
+  background: #f5f7fb;
+  color: #39445c;
+  font-weight: 600;
+}
+
+.twin-history-table td {
+  color: #4a5568;
+}
+
+.twin-history-table td strong {
+  color: #263b80;
+}
+
+.twin-history-empty {
+  padding: 18px;
+  text-align: center;
+  color: #718096;
+  background: #f5f7fb;
+  border-radius: 8px;
+}

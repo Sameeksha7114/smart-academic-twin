@@ -1,0 +1,1166 @@
+/* SMART ACADEMIC TWIN DASHBOARD */
+
+.twin-dashboard {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #182033;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.twin-header {
+  min-height: 82px;
+  background: #fff;
+  border-bottom: 1px solid #e5e8ef;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 5%;
+  gap: 20px;
+}
+
+.twin-brand,
+.twin-header-right,
+.twin-status,
+.twin-records-heading {
+  display: flex;
+  align-items: center;
+}
+
+.twin-brand {
+  gap: 13px;
+}
+
+.twin-brand-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  background: #243b80;
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+.twin-brand h1 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.twin-brand span {
+  display: block;
+  margin-top: 5px;
+  color: #7b8497;
+  font-size: 12px;
+}
+
+.twin-header-right {
+  gap: 20px;
+}
+
+.twin-status {
+  gap: 8px;
+  color: #536078;
+  font-size: 13px;
+}
+
+.twin-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #21ad76;
+}
+
+.twin-logout {
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  padding: 9px 16px;
+  color: #293b70;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* NAVIGATION */
+
+.twin-nav {
+  display: flex;
+  gap: 8px;
+  padding: 0 5%;
+  background: #fff;
+  border-bottom: 1px solid #e5e8ef;
+  overflow-x: auto;
+}
+
+.twin-nav button {
+  flex: 0 0 auto;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  padding: 17px 15px 14px;
+  background: transparent;
+  color: #68738a;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.twin-nav button.active {
+  color: #243b80;
+  border-bottom-color: #243b80;
+}
+
+/* MAIN CONTENT */
+
+.twin-main {
+  width: min(1200px, 90%);
+  margin: 30px auto 50px;
+}
+
+.twin-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 28px 30px;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #fff 0%, #edf2ff 100%);
+  border: 1px solid #e4e9f4;
+}
+
+.twin-welcome h2 {
+  margin: 7px 0;
+  font-size: clamp(22px, 3vw, 30px);
+}
+
+.twin-welcome p {
+  color: #778198;
+  margin: 7px 0 0;
+}
+
+.twin-eyebrow {
+  color: #6879ad;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  margin: 0 0 8px;
+}
+
+.twin-goal {
+  min-width: 210px;
+  padding: 16px 19px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #e5eaf4;
+}
+
+.twin-goal span {
+  display: block;
+  color: #818ba0;
+  font-size: 12px;
+  margin-bottom: 7px;
+}
+
+.twin-goal strong {
+  color: #243b80;
+}
+
+/* STATISTICS */
+
+.twin-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 22px 0;
+}
+
+.twin-stat-card,
+.twin-panel {
+  background: #fff;
+  border: 1px solid #e6eaf1;
+  border-radius: 13px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(25, 43, 82, .035);
+}
+
+.twin-stat-label {
+  display: block;
+  color: #778198;
+  font-size: 13px;
+}
+
+.twin-stat-card strong {
+  display: block;
+  margin: 9px 0 5px;
+  color: #243b80;
+  font-size: 28px;
+}
+
+.twin-stat-card small {
+  color: #8992a4;
+}
+
+/* DAILY ACTIONS */
+
+.twin-section {
+  margin: 28px 0;
+}
+
+.twin-section-heading,
+.twin-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.twin-section-heading h3,
+.twin-panel h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.twin-action-count,
+.twin-progress-status {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #edf2ff;
+  color: #354d91;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.twin-actions {
+  display: grid;
+  gap: 11px;
+}
+
+.twin-action {
+  display: flex;
+  gap: 15px;
+  padding: 17px;
+  background: #fff;
+  border: 1px solid #e6eaf1;
+  border-radius: 12px;
+}
+
+.twin-action-number,
+.twin-opportunity-number {
+  flex: 0 0 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #edf2ff;
+  color: #354d91;
+  font-weight: 800;
+}
+
+.twin-action-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.twin-action-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.twin-action-top h4 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.twin-action-content p {
+  margin: 8px 0;
+  color: #737f95;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.twin-priority {
+  border-radius: 20px;
+  padding: 5px 9px;
+  background: #f0f2f6;
+  color: #68738a;
+  font-size: 11px;
+}
+
+.twin-priority.high {
+  background: #fff0ed;
+  color: #c45c48;
+}
+
+.twin-priority.medium {
+  background: #fff7e8;
+  color: #a87925;
+}
+
+.twin-priority.low {
+  background: #eaf7f1;
+  color: #27815d;
+}
+
+.twin-category {
+  color: #6879ad;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* PANELS AND GRIDS */
+
+.twin-grid,
+.twin-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  margin-top: 20px;
+}
+
+.twin-panel-heading {
+  margin-bottom: 18px;
+}
+
+.twin-list-item,
+.twin-detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.twin-list-item:last-child,
+.twin-detail-item:last-child {
+  border-bottom: 0;
+}
+
+.twin-list-item strong,
+.twin-detail-item strong {
+  display: block;
+  font-size: 14px;
+}
+
+.twin-list-item span {
+  display: block;
+  margin-top: 4px;
+  color: #8992a4;
+  font-size: 12px;
+}
+
+.twin-list-item b {
+  color: #243b80;
+}
+
+.twin-positive {
+  color: #28815e;
+  background: #edf8f2;
+  padding: 14px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.twin-progress-items {
+  display: grid;
+  gap: 14px;
+}
+
+.twin-progress-items div {
+  display: flex;
+  justify-content: space-between;
+  color: #778198;
+  font-size: 13px;
+}
+
+.twin-progress-items strong {
+  color: #243b80;
+}
+
+/* ACADEMIC AND CAREER DETAILS */
+
+.twin-detail-section {
+  margin-top: 30px;
+}
+
+.twin-detail-section > h2 {
+  margin: 4px 0 20px;
+  font-size: 26px;
+}
+
+.twin-detail-grid .twin-panel > h3 {
+  margin-bottom: 15px;
+}
+
+.twin-detail-grid .twin-panel > p {
+  color: #778198;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.twin-recommendation {
+  padding: 10px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.twin-career-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 17px 20px;
+  margin-bottom: 18px;
+  border-radius: 11px;
+  background: #edf2ff;
+  color: #354d91;
+}
+
+.twin-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.twin-tags span {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #edf7f2;
+  color: #287b5b;
+  font-size: 12px;
+}
+
+.twin-tags.missing span {
+  background: #fff5e9;
+  color: #a87925;
+}
+
+/* PROJECTS */
+
+.twin-project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.twin-project-card {
+  padding: 20px;
+  border: 1px solid #e6eaf1;
+  border-radius: 13px;
+  background: #fff;
+}
+
+.twin-project-card > span {
+  color: #6879ad;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.twin-project-card h3 {
+  margin: 10px 0;
+}
+
+.twin-project-card p {
+  color: #778198;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.twin-tech {
+  padding-top: 12px;
+  color: #354d91;
+  font-size: 12px;
+}
+
+/* OPPORTUNITIES */
+
+.twin-opportunity-list {
+  display: grid;
+  gap: 12px;
+}
+
+.twin-opportunity {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  background: #fff;
+  border: 1px solid #e6eaf1;
+  border-radius: 12px;
+}
+
+.twin-opportunity > div:nth-child(2) {
+  flex: 1;
+}
+
+.twin-opportunity span {
+  color: #6879ad;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.twin-opportunity h3 {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+.twin-opportunity p {
+  margin: 0;
+  color: #778198;
+  font-size: 13px;
+}
+
+.twin-opportunity > strong {
+  color: #354d91;
+  font-size: 12px;
+}
+
+/* DATA ENTRY */
+
+.twin-data-description {
+  color: #778198;
+  margin: -8px 0 20px;
+  font-size: 14px;
+}
+
+.twin-data-panel {
+  margin: 18px 0;
+}
+
+.twin-data-panel > h3 {
+  margin-bottom: 18px;
+}
+
+.twin-data-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 9px;
+  max-width: 680px;
+}
+
+.twin-data-form label,
+.twin-data-label {
+  color: #4d5870;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.twin-data-form input,
+.twin-data-form select,
+.twin-data-form textarea,
+.twin-data-select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  margin-bottom: 8px;
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  background: #fff;
+  color: #182033;
+  font: inherit;
+  font-size: 14px;
+}
+
+.twin-data-form input:focus,
+.twin-data-form select:focus,
+.twin-data-form textarea:focus,
+.twin-data-select:focus {
+  outline: 2px solid #dce5ff;
+  border-color: #6b80c0;
+}
+
+.twin-data-form button {
+  justify-self: start;
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 19px;
+  background: #243b80;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.twin-data-form button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.twin-data-select {
+  max-width: 680px;
+  display: block;
+  margin: 9px 0 18px;
+}
+
+.twin-form-success {
+  color: #24835d;
+  font-size: 13px;
+  margin-top: 13px;
+}
+
+.twin-form-error {
+  color: #c34e4e;
+  font-size: 13px;
+  margin-top: 13px;
+}
+
+/* SAVED RECORDS */
+
+.twin-records-heading {
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.twin-records-heading h3 {
+  margin: 0;
+}
+
+.twin-records-heading button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 16px;
+  background: #243b80;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.twin-records-heading button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.twin-record-group {
+  margin-top: 24px;
+}
+
+.twin-record-group h4 {
+  color: #243b80;
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+
+.twin-record-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 14px 15px;
+  margin-bottom: 9px;
+  border: 1px solid #e5eaf3;
+  border-radius: 10px;
+  background: #f7f9fd;
+}
+
+.twin-record-content {
+  min-width: 0;
+}
+
+.twin-record-content strong {
+  color: #182033;
+  font-size: 14px;
+}
+
+.twin-record-content p {
+  color: #68738a;
+  font-size: 13px;
+  margin: 5px 0 0;
+  line-height: 1.45;
+}
+
+.twin-record-id {
+  color: #77839a;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.twin-record-empty {
+  color: #8993a5;
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+/* LOADING AND EMPTY STATES */
+
+.twin-empty {
+  padding: 20px;
+  text-align: center;
+  color: #8993a5;
+  background: #fff;
+  border: 1px dashed #dce2ec;
+  border-radius: 10px;
+}
+
+.twin-loading,
+.twin-error {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #35415b;
+  text-align: center;
+}
+
+.twin-loading p,
+.twin-error p {
+  color: #778198;
+}
+
+.twin-spinner {
+  width: 35px;
+  height: 35px;
+  border: 4px solid #e2e8f5;
+  border-top-color: #243b80;
+  border-radius: 50%;
+  animation: twin-spin .8s linear infinite;
+}
+
+@keyframes twin-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.twin-error button {
+  padding: 10px 17px;
+  border: 0;
+  border-radius: 8px;
+  background: #243b80;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* FOOTER */
+
+.twin-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 5%;
+  border-top: 1px solid #e5e8ef;
+  background: #fff;
+  color: #8992a4;
+  font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+  .twin-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .twin-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .twin-goal {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 620px) {
+  .twin-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .twin-header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .twin-main {
+    width: 92%;
+    margin-top: 18px;
+  }
+
+  .twin-grid,
+  .twin-detail-grid,
+  .twin-project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .twin-stats {
+    gap: 10px;
+  }
+
+  .twin-stat-card {
+    padding: 15px;
+  }
+
+  .twin-stat-card strong {
+    font-size: 23px;
+  }
+
+  .twin-action-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .twin-opportunity {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .twin-records-heading,
+  .twin-record-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .twin-footer {
+    flex-direction: column;
+  }
+}
+
+/* EDIT AND DELETE RECORDS */
+
+.twin-record-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.twin-record-actions button,
+.twin-edit-form button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #3157d5;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.twin-record-actions button:hover,
+.twin-edit-form button:hover {
+  opacity: 0.85;
+}
+
+.twin-record-actions .twin-delete-button {
+  background: #dc3545;
+}
+
+.twin-edit-form {
+  width: 100%;
+  margin-top: 18px;
+  padding: 18px;
+  border: 1px solid #dce2ee;
+  border-radius: 10px;
+  background: #f8faff;
+  box-sizing: border-box;
+}
+
+.twin-edit-form h4 {
+  margin-bottom: 14px;
+}
+
+.twin-edit-form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 600;
+}
+
+.twin-edit-form input,
+.twin-edit-form select,
+.twin-edit-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d4dbea;
+  border-radius: 6px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.twin-edit-form button {
+  margin: 14px 8px 0 0;
+}
+
+.twin-record-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.twin-record-content {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Academic Performance Summary */
+
+.twin-academic-summary {
+  margin-bottom: 25px;
+  padding: 22px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.twin-academic-summary-header h3 {
+  margin: 0 0 7px;
+  font-size: 20px;
+}
+
+.twin-academic-summary-header p {
+  margin: 0 0 20px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.twin-academic-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.twin-academic-summary-card {
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #f9fafb;
+}
+
+.twin-academic-summary-card span {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.twin-academic-summary-card h2 {
+  margin: 10px 0 0;
+  font-size: 23px;
+  color: #1f2937;
+}
+
+@media (max-width: 768px) {
+  .twin-academic-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+/* Academic Performance Charts */
+.twin-academic-charts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 22px 0 26px;
+}
+
+.twin-chart-panel {
+  min-width: 0;
+}
+
+.twin-chart-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.twin-chart-heading h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.twin-chart-heading span {
+  color: #7b8497;
+  font-size: 11px;
+  text-align: right;
+}
+
+.twin-chart-list {
+  display: grid;
+  gap: 19px;
+}
+
+.twin-chart-row {
+  min-width: 0;
+}
+
+.twin-chart-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.twin-chart-label span {
+  min-width: 0;
+  color: #536078;
+  overflow-wrap: anywhere;
+}
+
+.twin-chart-label strong {
+  flex: 0 0 auto;
+  color: #243b80;
+}
+
+.twin-chart-track {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #edf0f6;
+}
+
+.twin-chart-fill {
+  height: 100%;
+  min-width: 0;
+  border-radius: inherit;
+  transition: width 0.35s ease;
+}
+
+.twin-marks-fill {
+  background: #536fc5;
+}
+
+.twin-attendance-fill {
+  background: #24a47a;
+}
+
+.twin-chart-empty {
+  margin: 0;
+  padding: 22px 0;
+  color: #7b8497;
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .twin-academic-charts {
+    grid-template-columns: 1fr;
+  }
+}
+/* =====================================
+   STUDY PLANNER
+===================================== */
+
+.twin-study-description {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 10px 0 22px;
+  line-height: 1.6;
+}
+
+.twin-study-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 22px 0 28px;
+}
+
+.twin-study-summary-card {
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.twin-study-summary-card span {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.twin-study-summary-card h3 {
+  margin: 12px 0 0;
+  font-size: 25px;
+  color: #243b80;
+}
+
+.twin-study-list {
+  display: grid;
+  gap: 18px;
+}
+
+.twin-study-card {
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.twin-study-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.twin-study-type {
+  color: #64748b;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.twin-study-card-header h3 {
+  margin: 7px 0;
+  color: #1f2937;
+  font-size: 18px;
+}
+
+.twin-study-priority {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.twin-study-priority.high {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.twin-study-priority.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.twin-study-priority.low {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.twin-study-reason {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 12px 0;
+}
+
+.twin-study-duration {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #374151;
+}
+
+.twin-study-action {
+  margin-top: 15px;
+  padding: 14px;
+  background: #f8fafc;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #374151;
+}
+
+.twin-study-action p {
+  margin: 7px 0 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .twin-study-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .twin-study-card-header {
+    flex-direction: column;
+  }
+}

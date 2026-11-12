@@ -1,0 +1,49 @@
+{
+    "model_name": "Random Forest",
+    "target": "G3",
+    "features": [
+        "school",
+        "sex",
+        "age",
+        "address",
+        "famsize",
+        "Pstatus",
+        "Medu",
+        "Fedu",
+        "Mjob",
+        "Fjob",
+        "reason",
+        "guardian",
+        "traveltime",
+        "studytime",
+        "failures",
+        "schoolsup",
+        "famsup",
+        "paid",
+        "activities",
+        "nursery",
+        "higher",
+        "internet",
+        "romantic",
+        "famrel",
+        "freetime",
+        "goout",
+        "Dalc",
+        "Walc",
+        "health",
+        "absences",
+        "subject"
+    ],
+    "excluded_features": [
+        "G1",
+        "G2"
+    ],
+    "training_records": 835,
+    "testing_records": 209,
+    "evaluation": {
+        "Model": "Random Forest",
+        "MAE": 2.5172,
+        "RMSE": 3.4498,
+        "R2": 0.2302
+    }
+}

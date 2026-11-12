@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R2
+Linear Regression,2.6175,3.6916,0.1185
+Random Forest,2.5172,3.4498,0.2302
+Extra Trees,2.5705,3.5598,0.1804
+Dummy Regressor,2.9387,3.9481,-0.0082
